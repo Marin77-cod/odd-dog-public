@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Politica de confidențialitate a aplicației Android MyPFA.">
+    <title>Politica de confidențialitate – MyPFA</title>
+    <link rel="stylesheet" href="../assets/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="Odd Dog — pagina principală">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span>Odd Dog</span>
+      </a>
+    </header>
+
+    <main class="policy">
+      <p class="eyebrow">MyPFA</p>
+      <h1>Politica de confidențialitate – MyPFA</h1>
+      <dl class="metadata">
+        <div><dt>Aplicație</dt><dd>MyPFA</dd></div>
+        <div><dt>Developer</dt><dd>Odd Dog</dd></div>
+        <div><dt>Contact</dt><dd><a href="mailto:mypfa.suport@gmail.com">mypfa.suport@gmail.com</a></dd></div>
+        <div><dt>Ultima actualizare</dt><dd>13 august 2026</dd></div>
+      </dl>
+
+      <section>
+        <h2>1. Despre MyPFA</h2>
+        <p>
+          MyPFA este o aplicație Android pentru organizarea locală a evidenței
+          unui PFA: profil, tranzacții, parteneri, documente justificative,
+          extrase bancare, registre, mijloace fixe și estimări fiscale. MyPFA nu
+          oferă cont online și nu sincronizează baza contabilă cu un backend
+          propriu.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Date păstrate local</h2>
+        <p>
+          În funcție de utilizare, dispozitivul poate păstra numele și datele
+          PFA-ului, CUI, adresă, IBAN, clienți, furnizori, tranzacții, setări
+          fiscale, documente, imagini, extrase bancare și informații rezultate
+          din prelucrarea lor. Aceste date sunt păstrate în spațiul aplicației și
+          nu sunt încărcate pe un server MyPFA.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Fotografii, documente, scanare și OCR</h2>
+        <p>
+          Camera, scanarea și selectarea fișierelor pornesc numai la acțiunea
+          utilizatorului. MyPFA folosește Google ML Kit pentru scanarea
+          documentelor și recunoașterea textului (OCR). Conform documentației
+          Google, procesarea imaginilor și textului de intrare are loc pe
+          dispozitiv, iar intrările și rezultatele procesării nu sunt trimise
+          serverelor Google.
+        </p>
+        <p>
+          Componentele ML Kit pot contacta serverele Google pentru actualizări,
+          modele și informații de compatibilitate. Ele pot transmite și date
+          tehnice precum informații despre dispozitiv și aplicație,
+          identificatori per instalare, metrici de performanță, configurația
+          API, dimensiunea intrărilor și ieșirilor, tipuri de evenimente și
+          coduri de eroare. Google declară că folosește aceste date pentru
+          diagnostic și analiza utilizării, că le criptează în tranzit prin
+          HTTPS și că nu le transferă către terți.
+        </p>
+        <p class="source-note">
+          Surse oficiale: <a href="https://developers.google.com/ml-kit/terms">ML Kit Terms &amp; Privacy</a>
+          și <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data disclosure</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Acces la internet și servicii terțe</h2>
+        <p>
+          MyPFA nu folosește internetul pentru a trimite baza contabilă către un
+          serviciu propriu. Accesul la rețea poate fi folosit de Google ML Kit și
+          Google Play services pentru descărcarea componentelor necesare,
+          compatibilitate și metricile tehnice descrise mai sus. Linkurile către
+          pagini publice sunt deschise în browserul extern ales de dispozitiv.
+        </p>
+        <p>
+          Serviciul terț integrat relevant pentru procesarea documentelor este
+          Google ML Kit. La export, distribuire sau tipărire, utilizatorul alege
+          aplicația ori serviciul extern care primește fișierul; politica acelui
+          destinatar se aplică după predarea fișierului.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Importul extraselor bancare</h2>
+        <p>
+          Importul bancar curent acceptă numai extrase BRD în format PDF digital
+          recunoscut de parserul aplicației. PDF-ul selectat, textul extras și
+          rezultatele importului sunt procesate și păstrate local. MyPFA nu este
+          afiliată cu BRD sau cu alte bănci și nu oferă conectare la conturi
+          bancare.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. PDF, Excel, ZIP, backup și distribuire</h2>
+        <p>
+          PDF-urile, fișierele Excel, pachetele contabile și backupurile ZIP sunt
+          create numai la cererea utilizatorului. Backupul poate include baza de
+          date, documentele atașate și extrasele găsite pe dispozitiv. Restaurarea
+          unui backup înlocuiește datele locale curente cu conținutul backupului
+          ales.
+        </p>
+        <p>
+          Utilizatorul decide unde salvează, tipărește sau distribuie fișierele.
+          Acestea pot conține date personale și financiare. După salvarea ori
+          trimiterea lor în afara MyPFA, protejarea și ștergerea copiilor depind
+          de utilizator și de aplicația sau locația aleasă.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Păstrarea, backupul Android și ștergerea</h2>
+        <p>
+          Datele locale sunt păstrate până când utilizatorul le șterge din
+          aplicație sau dezinstalează aplicația. Backupul automat Android și
+          transferul automat al datelor aplicației sunt dezactivate; pentru
+          mutarea datelor, utilizatorul trebuie să creeze un backup ZIP.
+        </p>
+        <p>
+          Funcția „Șterge toate datele MyPFA” elimină înregistrările din baza
+          locală și încearcă să șteargă fișierele administrate de aplicație.
+          Dacă unele fișiere nu pot fi eliminate, aplicația informează
+          utilizatorul. Fișierele exportate anterior trebuie șterse separat din
+          locațiile sau aplicațiile în care au fost salvate. Ștergerea locală nu
+          poate elimina retroactiv date tehnice deja procesate de Google ML Kit.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Securitate</h2>
+        <p>
+          MyPFA păstrează datele în spațiul local al aplicației și nu activează
+          backupul automat Android. Nicio metodă de stocare nu poate garanta
+          securitate absolută. Utilizatorul este responsabil să protejeze
+          accesul la dispozitiv, backupurile și fișierele exportate și să le
+          păstreze numai în locații de încredere.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Copii</h2>
+        <p>MyPFA nu este destinată în mod special copiilor.</p>
+      </section>
+
+      <section>
+        <h2>10. Modificarea politicii</h2>
+        <p>
+          Această politică poate fi actualizată când se schimbă funcțiile
+          aplicației, SDK-urile terțe sau cerințele aplicabile. Versiunea
+          publicată va indica data ultimei actualizări.
+        </p>
+      </section>
+
+      <section>
+        <h2>11. Despre acest site</h2>
+        <p>
+          Site-ul public Odd Dog este static și nu include formulare, analytics,
+          publicitate, tracking sau cookies setate de site. Găzduirea este
+          asigurată prin GitHub Pages, căruia i se aplică propriile politici și
+          jurnale tehnice de operare.
+        </p>
+      </section>
+
+      <section class="contact-card">
+        <h2>Contact</h2>
+        <p>Pentru întrebări privind confidențialitatea: <a href="mailto:mypfa.suport@gmail.com">mypfa.suport@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p><a href="../">Înapoi la Odd Dog</a></p>
+    </footer>
+  </body>
+</html>
